@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roblox Soul SS Executor</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #0f0;
+      font-family: 'Courier New', Courier, monospace;
+      text-align: center;
+      padding: 50px;
+    }
+    .label {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+      color: #ff0000;
+    }
+    .random-text {
+      font-size: 1.5em;
+      margin: 20px 0;
+    }
+    .download-btn {
+      background-color: #00ff00;
+      color: #000;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      cursor: pointer;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #0f0;
+    }
+    .message {
+      margin-top: 30px;
+      font-size: 1.5em;
+      color: #ff0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="label">
+    Install executor Roblox soul ss — no virus, only Trojan 🐴, malware 🐛, and spyware 👁️ for APK phones
+  </div>
+
+  <div class="random-text" id="randomText">Loading cursed glyphs...</div>
+
+  <button class="download-btn" onclick="showMessage()">Download</button>
+
+  <div class="message" id="message"></div>
+
+  <script>
+    const texts = [
+      "مرحبا بك في موقعنا", // Arabic
+      "नमस्ते आपका स्वागत है", // Hindi
+      "欢迎来到我们的网站", // Chinese
+      "Добро пожаловать на наш сайт", // Russian
+      "𓂀𓆣𓊽𓋹𓏏𓊃𓅓𓄿𓎛𓃭" // cursed glyphs
+    ];
+
+    function getRandomText() {
+      const index = Math.floor(Math.random() * texts.length);
+      return texts[index];
+    }
+
+    document.getElementById("randomText").innerText = getRandomText();
+
+    function showMessage() {
+      document.getElementById("message").innerText = "Nice try diddy 💀";
+    }
+  </script>
+
+</body>
+</html>
